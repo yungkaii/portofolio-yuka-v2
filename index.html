@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUKAFII - Web Designer & Developer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">YUKA</a>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Yuka</a></li>
+                    <li><a href="#skills">My Skills</a></li>
+                    <li><a href="#portfolio">Project</a></li>
+                    <li><a href="#contact" class="btn-contact">Hubungi Saya</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <p class="fade-in">Halo, saya YUKAFII!</p>
+                <h1 class="fade-in">Kegagalan hari ini adalah persiapan untuk keberhasilan esok.</h1>
+                <p class="fade-in">Saya seorang siswa SMKN1 CIOMAS yang bersemangat ingin menjadi Game Developer yang profesional dalam membuat dan merancangnya</p>
+                <div class="social-icons fade-in">
+                <a href="https://www.instagram.com/irumiina/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/6288291394980" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="foto nametag.png" alt="Foto YUNGKAI">
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title fade-in">My Skills</h2>
+        <div class="skills-grid">
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML</h3>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS</h3>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 50%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <i class="fab fa-js-square"></i>
+                        <h3>JavaScript</h3>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 35%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>GDScript</h3>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%;"></div>
+                    </div>
+                </div>
+
+            </div>
+</section>
+    
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title fade-in">Karya</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in">
+                    <img src="ular jawa2.png" alt="ULAR JAWA">
+                    <a href="ular.html" target="_blank" class="portfolio-item fade-in"></a>
+                    <div class="portfolio-overlay">
+                        <h3>GAME ULAR JAWA</h3>
+                        <p></p>
+                    </div>
+                </div>
+    </section>
+
+ <section id="contact" class="contact">
+    <div class="container fade-in">
+        <h2>Hubungi Saya</h2>
+        <p>Kalo ada saran atau pesan boleh isi dibawah yaa!</p>
+        
+        <form action="https://formspree.io/f/xpwyzgyk" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="nama">Nama Kamu</label>
+                <input type="text" id="nama" name="nama" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="pesan">Pesan Kamu</label>
+                <textarea id="pesan" name="pesan" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Kirim Pesan</button>
+        </form>
+    </div>
+</section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 YUKAFII. Dibuat dengan Penuh SIGMA.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
